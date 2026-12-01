@@ -1,8 +1,8 @@
 {
-  "versionCode": 50,
-  "versionName": "0.45.0",
+  "versionCode": 51,
+  "versionName": "0.46.0",
   "apkUrl": "https://github.com/marchenry73/ledger-releases/releases/latest/download/ledger.apk",
-  "sizeBytes": 33660143,
-  "releasedOn": "2026-11-27",
-  "notes": "Bug fixes: CSV re-import no longer merges two purchases, bank sync no longer skips rows after one you typed in, the forecast no longer subtracts a bill already paid, and twice-a-month bills land on the right days."
+  "sizeBytes": 33674455,
+  "releasedOn": "2026-12-01",
+  "notes": "Refunds now reduce spending instead of counting as income. Net worth history keeps accounts you have closed. Two phones that add the same tag end up with one. Budget targets split evenly in twice-a-month budgets."
 }
