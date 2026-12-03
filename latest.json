@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "0.50.0",
+  "versionCode": 56,
+  "versionName": "0.51.0",
   "apkUrl": "https://github.com/marchenry73/ledger-releases/releases/latest/download/ledger.apk",
-  "sizeBytes": 33957695,
+  "sizeBytes": 33959995,
   "releasedOn": "2026-12-03",
-  "notes": "Merge duplicate merchants, make a rule straight from a transaction, change an account's type, and set goal, owner, merchant or note on many transactions at once."
+  "notes": "Card and bank purchases appear as soon as you make them, marked pending, and turn into the posted transaction without losing anything you set. (Needs bank connections switched on.)"
 }
