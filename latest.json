@@ -1,8 +1,8 @@
 {
-  "versionCode": 51,
-  "versionName": "0.46.0",
+  "versionCode": 52,
+  "versionName": "0.47.0",
   "apkUrl": "https://github.com/marchenry73/ledger-releases/releases/latest/download/ledger.apk",
-  "sizeBytes": 33674455,
-  "releasedOn": "2026-12-01",
-  "notes": "Refunds now reduce spending instead of counting as income. Net worth history keeps accounts you have closed. Two phones that add the same tag end up with one. Budget targets split evenly in twice-a-month budgets."
+  "sizeBytes": 33913667,
+  "releasedOn": "2026-12-03",
+  "notes": "In-app updates: a persistent Update button now stays in the header whenever a new build is ready, downloads show live MB progress, cached APKs install without re-downloading, and Android’s installer launches reliably with a one-tap install permission shortcut."
 }
