@@ -1,8 +1,8 @@
 {
-  "versionCode": 52,
-  "versionName": "0.47.0",
+  "versionCode": 53,
+  "versionName": "0.48.0",
   "apkUrl": "https://github.com/marchenry73/ledger-releases/releases/latest/download/ledger.apk",
-  "sizeBytes": 33913667,
+  "sizeBytes": 33929419,
   "releasedOn": "2026-12-03",
-  "notes": "In-app updates: a persistent Update button now stays in the header whenever a new build is ready, downloads show live MB progress, cached APKs install without re-downloading, and Android’s installer launches reliably with a one-tap install permission shortcut."
+  "notes": "Fixes across the new screens: CSV import with a split rule works again, Year in Review and Savings Found no longer count money twice, Rapid Review keeps your tags, and deletes now ask first."
 }
