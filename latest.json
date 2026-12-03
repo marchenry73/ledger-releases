@@ -1,8 +1,8 @@
 {
-  "versionCode": 53,
-  "versionName": "0.48.0",
+  "versionCode": 54,
+  "versionName": "0.49.0",
   "apkUrl": "https://github.com/marchenry73/ledger-releases/releases/latest/download/ledger.apk",
-  "sizeBytes": 33929419,
+  "sizeBytes": 33933971,
   "releasedOn": "2026-12-03",
-  "notes": "Fixes across the new screens: CSV import with a split rule works again, Year in Review and Savings Found no longer count money twice, Rapid Review keeps your tags, and deletes now ask first."
+  "notes": "A fresh look for Year in Review, Savings Found and Rapid Review, friendlier empty screens, and dates written out in words everywhere."
 }
