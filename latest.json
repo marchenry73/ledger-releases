@@ -1,8 +1,8 @@
 {
-  "versionCode": 57,
-  "versionName": "0.52.0",
+  "versionCode": 58,
+  "versionName": "0.53.0",
   "apkUrl": "https://github.com/marchenry73/ledger-releases/releases/latest/download/ledger.apk",
-  "sizeBytes": 33961587,
-  "releasedOn": "2026-12-03",
-  "notes": "A heads-up when everyday spending is running ahead of the month, with where it is heading and how much is left per day."
+  "sizeBytes": 33976647,
+  "releasedOn": "2026-12-04",
+  "notes": "Put your debt payoff plan in the budget: each loan gets a category with this month's payment, and payments to the loan come out of it instead of quietly shrinking what is left to assign."
 }
