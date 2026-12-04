@@ -1,8 +1,8 @@
 {
-  "versionCode": 60,
-  "versionName": "0.55.0",
+  "versionCode": 61,
+  "versionName": "0.56.0",
   "apkUrl": "https://github.com/marchenry73/ledger-releases/releases/latest/download/ledger.apk",
-  "sizeBytes": 33989439,
+  "sizeBytes": 33997583,
   "releasedOn": "2026-12-04",
-  "notes": "Export what you see: on Transactions, Export saves exactly the transactions your search, dates and filters show, as a spreadsheet file. The file name says the dates it covers. · A split transaction is now one line per part, each with its own category, in every export. Filtered..."
+  "notes": "Two new reports: Spending by account and Spending by tag. They add up to the same money as Spending by category for the same dates, and the Leave out filters work on them too. · In the tag report, a transaction with two tags counts under both, and each share is of everything y..."
 }
