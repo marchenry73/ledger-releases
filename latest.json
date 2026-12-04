@@ -1,8 +1,8 @@
 {
-  "versionCode": 59,
-  "versionName": "0.54.0",
+  "versionCode": 60,
+  "versionName": "0.55.0",
   "apkUrl": "https://github.com/marchenry73/ledger-releases/releases/latest/download/ledger.apk",
-  "sizeBytes": 33983607,
+  "sizeBytes": 33989439,
   "releasedOn": "2026-12-04",
-  "notes": "Arrange your categories: in Categories, turn on Arrange to move groups and categories up or down. The budget follows your order. · Archived categories with nothing in them no longer clutter the budget."
+  "notes": "Export what you see: on Transactions, Export saves exactly the transactions your search, dates and filters show, as a spreadsheet file. The file name says the dates it covers. · A split transaction is now one line per part, each with its own category, in every export. Filtered..."
 }
