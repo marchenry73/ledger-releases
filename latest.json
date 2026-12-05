@@ -1,8 +1,8 @@
 {
-  "versionCode": 61,
-  "versionName": "0.56.0",
+  "versionCode": 62,
+  "versionName": "0.57.0",
   "apkUrl": "https://github.com/marchenry73/ledger-releases/releases/latest/download/ledger.apk",
-  "sizeBytes": 33997583,
-  "releasedOn": "2026-12-04",
-  "notes": "Two new reports: Spending by account and Spending by tag. They add up to the same money as Spending by category for the same dates, and the Leave out filters work on them too. · In the tag report, a transaction with two tags counts under both, and each share is of everything y..."
+  "sizeBytes": 34014179,
+  "releasedOn": "2026-12-05",
+  "notes": "Budget a whole group with one amount. On the Budget screen choose By group, then As a group on any group: you set one figure for, say, Everyday, and its categories show what they spent. · Amounts already set on the categories stay and count toward the group, so switching on or..."
 }
