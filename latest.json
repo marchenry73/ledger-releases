@@ -1,8 +1,8 @@
 {
-  "versionCode": 62,
-  "versionName": "0.57.0",
+  "versionCode": 63,
+  "versionName": "0.58.0",
   "apkUrl": "https://github.com/marchenry73/ledger-releases/releases/latest/download/ledger.apk",
-  "sizeBytes": 34014179,
+  "sizeBytes": 34024835,
   "releasedOn": "2026-12-05",
-  "notes": "Budget a whole group with one amount. On the Budget screen choose By group, then As a group on any group: you set one figure for, say, Everyday, and its categories show what they spent. · Amounts already set on the categories stay and count toward the group, so switching on or..."
+  "notes": "Bar charts now show a dashed average line: on Home, Cash flow, Trends, Year in review, the business screen, and the Spending by month, Income vs expenses and Annual spending reports. The legend shows each average, e.g. \"Spending avg $2,730.32\". · The average uses only finished..."
 }
