@@ -1,8 +1,8 @@
 {
-  "versionCode": 63,
-  "versionName": "0.58.0",
+  "versionCode": 64,
+  "versionName": "0.59.0",
   "apkUrl": "https://github.com/marchenry73/ledger-releases/releases/latest/download/ledger.apk",
-  "sizeBytes": 34024835,
+  "sizeBytes": 34042183,
   "releasedOn": "2026-12-05",
-  "notes": "Bar charts now show a dashed average line: on Home, Cash flow, Trends, Year in review, the business screen, and the Spending by month, Income vs expenses and Annual spending reports. The legend shows each average, e.g. \"Spending avg $2,730.32\". · The average uses only finished..."
+  "notes": "The Accounts page can be filtered by several things at once: type, what you own or owe, your own groups, bank, how it's connected (a bank feed or added by hand), and household or business. Tap Filter; picking two types shows both, and adding a bank narrows them to that bank. ·..."
 }
