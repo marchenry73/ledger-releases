@@ -1,8 +1,8 @@
 {
-  "versionCode": 64,
-  "versionName": "0.59.0",
+  "versionCode": 65,
+  "versionName": "0.60.0",
   "apkUrl": "https://github.com/marchenry73/ledger-releases/releases/latest/download/ledger.apk",
-  "sizeBytes": 34042183,
+  "sizeBytes": 34062287,
   "releasedOn": "2026-12-05",
-  "notes": "The Accounts page can be filtered by several things at once: type, what you own or owe, your own groups, bank, how it's connected (a bank feed or added by hand), and household or business. Tap Filter; picking two types shows both, and adding a bank narrows them to that bank. ·..."
+  "notes": "New on Home: Month in review. Swipe through a month: money in and out with what you kept, where it went, what you spent more or less on than usual, and who you paid, plus how your net worth moved when your saved balances cover the month. · It opens on last month. The arrows st..."
 }
