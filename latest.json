@@ -1,8 +1,8 @@
 {
-  "versionCode": 66,
-  "versionName": "0.61.0",
+  "versionCode": 67,
+  "versionName": "0.62.0",
   "apkUrl": "https://github.com/marchenry73/ledger-releases/releases/latest/download/ledger.apk",
-  "sizeBytes": 34072991,
+  "sizeBytes": 34077419,
   "releasedOn": "2026-12-06",
-  "notes": "Reports now suggests ideas built from your own categories, and each says why it was offered: travel spend (from categories like Hotels, Flights or a Travel group), a discretionary trend that leaves your essentials out, tax-deductible spending, rental income against its costs, ..."
+  "notes": "Charts remember the time range you pick (1M, 3M, 1Y, All...) on every phone you use: net worth on Home, the Net worth page, Accounts, each account's page, and Trends. · Each chart keeps its own range, and each person in the household keeps their own. Choosing a range syncs a s..."
 }
