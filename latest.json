@@ -1,8 +1,8 @@
 {
-  "versionCode": 67,
-  "versionName": "0.62.0",
+  "versionCode": 68,
+  "versionName": "0.63.0",
   "apkUrl": "https://github.com/marchenry73/ledger-releases/releases/latest/download/ledger.apk",
-  "sizeBytes": 34077419,
+  "sizeBytes": 34091023,
   "releasedOn": "2026-12-06",
-  "notes": "Charts remember the time range you pick (1M, 3M, 1Y, All...) on every phone you use: net worth on Home, the Net worth page, Accounts, each account's page, and Trends. · Each chart keeps its own range, and each person in the household keeps their own. Choosing a range syncs a s..."
+  "notes": "On the web, right-click a transaction to tag it. A small menu opens beside the pointer with every tag and a tick box: click one to put it on, click again to take it off. The menu stays open so you can add several. · Right-click a row that is part of a selection and the menu ta..."
 }
