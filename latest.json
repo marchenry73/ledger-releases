@@ -1,8 +1,8 @@
 {
-  "versionCode": 68,
-  "versionName": "0.63.0",
+  "versionCode": 69,
+  "versionName": "0.64.0",
   "apkUrl": "https://github.com/marchenry73/ledger-releases/releases/latest/download/ledger.apk",
-  "sizeBytes": 34091023,
+  "sizeBytes": 34389994,
   "releasedOn": "2026-12-06",
-  "notes": "On the web, right-click a transaction to tag it. A small menu opens beside the pointer with every tag and a tick box: click one to put it on, click again to take it off. The menu stays open so you can add several. · Right-click a row that is part of a selection and the menu ta..."
+  "notes": "Goals can have a picture. Open a goal and tap \"Add a picture\": choose one of ten drawn covers (the ones that suit the goal's name come first, so a trip offers the coast and an emergency fund the forest), or use a photo of your own. · A photo is cropped to a wide banner around ..."
 }
