@@ -1,8 +1,8 @@
 {
-  "versionCode": 70,
-  "versionName": "0.65.0",
+  "versionCode": 71,
+  "versionName": "0.66.0",
   "apkUrl": "https://github.com/marchenry73/ledger-releases/releases/latest/download/ledger.apk",
-  "sizeBytes": 34402314,
+  "sizeBytes": 34408370,
   "releasedOn": "2026-12-06",
-  "notes": "Merchants can have their own logo. Open More > Merchants, tap a merchant and choose \"Upload a logo\". It shows in place of the letter beside that merchant in your transactions, on account pages and in the merchant list. · A square logo fills the round badge; a wide or tall one ..."
+  "notes": "Reports has an \"All time\" range, from your first transaction to today. · Reports now opens on the range you last picked on that phone or computer. The first time, a phone opens on All time and a computer on This month. · On a phone, the range and report rows scroll themselves ..."
 }
