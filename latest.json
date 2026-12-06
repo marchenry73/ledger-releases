@@ -1,8 +1,8 @@
 {
-  "versionCode": 65,
-  "versionName": "0.60.0",
+  "versionCode": 66,
+  "versionName": "0.61.0",
   "apkUrl": "https://github.com/marchenry73/ledger-releases/releases/latest/download/ledger.apk",
-  "sizeBytes": 34062287,
-  "releasedOn": "2026-12-05",
-  "notes": "New on Home: Month in review. Swipe through a month: money in and out with what you kept, where it went, what you spent more or less on than usual, and who you paid, plus how your net worth moved when your saved balances cover the month. · It opens on last month. The arrows st..."
+  "sizeBytes": 34072991,
+  "releasedOn": "2026-12-06",
+  "notes": "Reports now suggests ideas built from your own categories, and each says why it was offered: travel spend (from categories like Hotels, Flights or a Travel group), a discretionary trend that leaves your essentials out, tax-deductible spending, rental income against its costs, ..."
 }
