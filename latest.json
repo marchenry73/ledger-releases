@@ -1,8 +1,8 @@
 {
-  "versionCode": 69,
-  "versionName": "0.64.0",
+  "versionCode": 70,
+  "versionName": "0.65.0",
   "apkUrl": "https://github.com/marchenry73/ledger-releases/releases/latest/download/ledger.apk",
-  "sizeBytes": 34389994,
+  "sizeBytes": 34402314,
   "releasedOn": "2026-12-06",
-  "notes": "Goals can have a picture. Open a goal and tap \"Add a picture\": choose one of ten drawn covers (the ones that suit the goal's name come first, so a trip offers the coast and an emergency fund the forest), or use a photo of your own. · A photo is cropped to a wide banner around ..."
+  "notes": "Merchants can have their own logo. Open More > Merchants, tap a merchant and choose \"Upload a logo\". It shows in place of the letter beside that merchant in your transactions, on account pages and in the merchant list. · A square logo fills the round badge; a wide or tall one ..."
 }
