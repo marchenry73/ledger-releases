@@ -1,8 +1,8 @@
 {
-  "versionCode": 73,
-  "versionName": "0.68.0",
+  "versionCode": 74,
+  "versionName": "0.68.1",
   "apkUrl": "https://github.com/marchenry73/ledger-releases/releases/latest/download/ledger.apk",
-  "sizeBytes": 34430694,
+  "sizeBytes": 34431350,
   "releasedOn": "2026-12-07",
-  "notes": "New Home card, Investments: what your brokerage and retirement accounts are worth today, a chart of their value, and how much it moved over 1M, 3M, this year, 1Y or all time. The range you pick is remembered. · If your history is shorter than the range, the card says where it ..."
+  "notes": "Fixed: the change under a balance chart said \"past 1Y\" (or 6M, 3M...) even when your history is shorter than that. It now says \"since\" the date the history starts. This was on Home, Accounts, each account, and Net worth. · Fixed: on Accounts and Rules, the move up/down buttons..."
 }
